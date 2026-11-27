@@ -7,7 +7,7 @@ This page is dedicated to showcase my development projects.<br>
 
 Wanna check out my **UI/UX Designs** instead? Visit:
 
-[![My Portfolio](https://img.shields.io/badge/My_Portfolio-835EA3?style=for-the-badge)](https://github.com/ychine)
+[![My Portfolio](https://img.shields.io/badge/My_Portfolio-835EA3?style=for-the-badge)](https://rich-benitez.vercel.app/)
 </div>
 
 ---
